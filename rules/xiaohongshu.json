@@ -3,7 +3,7 @@
   "rules": [
     {
       "id": "builtin.xiaohongshu.share-clean",
-      "version": 7,
+      "version": 8,
       "displayName": "小红书",
       "source": {
         "kind": "REMOTE",
@@ -107,12 +107,15 @@
           "app_version",
           "share_from_user_hidden",
           "author_share",
+          "commentAnchorType",
+          "commentFeaturesOpt",
           "xhsshare",
           "shareRedId",
           "apptime",
           "share_id",
           "share_source",
           "share_channel",
+          "track_code",
           "appuid",
           "share_from",
           "share_type",

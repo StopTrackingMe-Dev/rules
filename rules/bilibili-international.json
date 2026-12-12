@@ -3,7 +3,7 @@
   "rules": [
     {
       "id": "builtin.bilibili-international.share-clean",
-      "version": 2,
+      "version": 3,
       "displayName": "哔哩哔哩国际版",
       "source": {
         "kind": "REMOTE",
@@ -62,7 +62,8 @@
       },
       "redirectPolicy": {
         "shortLinkHosts": [
-          "b23.tv"
+          "b23.tv",
+          "bili2233.cn"
         ],
         "allowedFinalHosts": [
           "bilibili.com",
